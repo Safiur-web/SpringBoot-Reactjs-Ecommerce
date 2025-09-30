@@ -1,0 +1,13 @@
+# Backend
+Ecommerce-Backend/target/
+*.jar
+
+# Frontend
+Ecommerce-Frontend/node_modules/
+dist/
+.env
+
+# IDE files
+.vscode/
+*.iml
+.idea/
